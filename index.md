@@ -13,9 +13,9 @@ Small Windows apps that work offline and collect nothing.
 
 ## Report a problem or ask a question
 
-[Open an issue on GitHub](https://github.com/raidingrain6/fwa-apps/issues/new). Say which app and version you use, what you did and what happened.
+Email [triple-orderly-0q@icloud.com](mailto:triple-orderly-0q@icloud.com), or [open an issue on GitHub](https://github.com/raidingrain6/fwa-apps/issues/new). Say which app and version you use, what you did and what happened.
 
-Issues are public. Please don't attach shipping labels, private videos or other personal information.
+GitHub issues are public. Please don't attach shipping labels, private videos or other personal information.
 
 ## Support the apps
 
