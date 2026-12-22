@@ -7,6 +7,10 @@ permalink: /donate
 
 SizeFit, LabelSnap and MicDot are free, with every feature included.
 
-The tip page isn't open yet. Thank you for looking! A rating in the Microsoft Store helps too.
+If one of them saves you time, you can support the work on Patreon:
 
-Tips are voluntary and unlock nothing in the apps. Microsoft is not the fundraiser or sponsor.
+**[Support on Patreon](https://www.patreon.com/17365483/join)**
+
+Patreon memberships renew every month until you cancel. A rating in the Microsoft Store helps too. Thank you!
+
+Support is voluntary and unlocks nothing in the apps. Microsoft is not the fundraiser or sponsor.
